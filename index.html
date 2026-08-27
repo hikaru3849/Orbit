@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Orbit WorkspaceLauncher — 仕事に必要なアプリ、ファイル、URLをワンクリックで起動。ブラウザで無料デモを体験できます。">
+  <meta name="theme-color" content="#07090f">
+  <title>Orbit — 仕事の始まりを、ワンクリックに。</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="orbit-demo.css">
+  <link rel="stylesheet" href="polish.css">
+  <link rel="stylesheet" href="language.css">
+  <script src="script.js" defer></script>
+  <script src="i18n.js" defer></script>
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header" id="siteHeader">
+    <a class="brand" href="#top" aria-label="Orbit ホーム">
+      <span class="brand-mark" aria-hidden="true"><i></i></span>
+      <span>Orbit</span>
+    </a>
+    <nav aria-label="メインナビゲーション">
+      <a href="#features">機能</a>
+      <a href="#demo">デモ</a>
+      <a href="#pricing">価格</a>
+    </nav>
+    <div class="nav-actions"><a class="lang-switch" href="?lang=en" aria-label="Switch to English">EN</a><a class="nav-cta" href="https://apps.microsoft.com/detail/9PPDQFF0HBS7" target="_blank" rel="noopener noreferrer">購入する</a></div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-glow glow-a"></div>
+      <div class="hero-glow glow-b"></div>
+      <p class="eyebrow reveal">WORKSPACE LAUNCHER FOR DEEP FOCUS</p>
+      <h1 class="reveal">仕事の始まりを、<br><span>ワンクリック</span>に。</h1>
+      <p class="hero-copy reveal">アプリ、ファイル、フォルダ、Webページ。<br>プロジェクトに必要なすべてを、Orbitからまとめて起動。</p>
+      <div class="hero-actions reveal">
+        <a class="button button-primary" href="#demo">デモを試す <span>↘</span></a>
+        <a class="button button-ghost" href="#features">詳しく見る</a>
+      </div>
+      <p class="microcopy reveal">インストール不要 · アカウント登録不要 · 約60秒</p>
+
+      <div class="product-stage reveal" aria-label="Orbitアプリのプレビュー">
+        <div class="real-window"><div class="real-title"><span>▣　Orbit Workspaces</span><span>—　□　×</span></div><div class="real-blue"><h2>Orbit Workspaces</h2><p>Group apps, files, folders, and web pages into a single workspace.</p><div class="real-grid"><aside class="glass"><small>Workspaces</small><b>│ Development</b><div><button>＋ New</button><button>Delete</button></div></aside><section class="glass editor"><small>Name</small><strong>Development</strong><p>Show in circular launcher</p><label><i></i> On</label><div class="real-add"><button>＋ Installed app</button><button>＋ Executable</button><button>＋ File</button><button>＋ Folder</button></div><div class="real-move"><button>↑ Move up</button><button>↓ Move down</button><button>Remove item</button></div></section></div><div class="real-actions"><button>Run to test</button><button>Save</button></div></div></div>
+      </div>
+    </section>
+
+    <section class="demo-section" id="demo">
+      <div class="section-heading">
+        <p class="eyebrow">INTERACTIVE DEMO</p>
+        <h2>ブラウザで、<br>体験してみる。</h2>
+        <p>製品版の中心体験を、ブラウザで。<br>あなたの端末には何もインストールしません。</p>
+      </div>
+      <div class="demo-shell" id="demoShell">
+        <div class="demo-topbar"><span><i></i> ORBIT DEMO</span><span class="demo-step">STEP <b id="stepNumber">01</b> / 03</span></div>
+        <div class="real-demo orbit-playground" id="orbitPlayground">
+          <div class="orbit-demo-top"><b>Orbit</b><div><button>☆</button><button>◫</button><button>▣</button></div><span>日本語　•••</span></div>
+          <div class="desktop-label"><b>Desktop</b><small><span id="ringIndex">1</span> / 5　Ctrl + ← →</small></div>
+          <div class="rotation-help">リングをドラッグして回す <span>↔</span></div>
+          <div class="interactive-ring" id="interactiveRing" tabindex="0" aria-label="回転できるOrbitランチャー">
+            <div class="ring-line"></div>
+            <button class="orbit-node node-file" data-angle="-90" data-name="Project Notes" data-type="FILE" data-desc="Open with the default app"><i class="file-shape"></i></button>
+            <button class="orbit-node node-chrome" data-angle="-18" data-name="Google Chrome" data-type="APP" data-desc="Launch Google Chrome"><i></i></button>
+            <button class="orbit-node node-list" data-angle="54" data-name="Task List" data-type="FILE" data-desc="Open with the default app"><i>☷</i></button>
+            <button class="orbit-node node-vlc" data-angle="126" data-name="VLC media player" data-type="APP" data-desc="Launch VLC media player"><i>▲</i></button>
+            <button class="orbit-node node-folder" data-angle="198" data-name="Project Assets" data-type="FOLDER" data-desc="Folder containing 6 items"><i>▰</i></button>
+            <div class="workspace-core"><i id="coreIcon" class="file-shape"></i><b id="coreName">Project Notes</b><small id="coreDesc">Open with the default app</small><button id="coreOpen">Open　↵</button></div>
+          </div>
+          <aside class="pc-manager"><h3><strong>製品版では</strong><br>このようにあなたのPCを<br>美しく管理できます。</h3><div class="selected-file"><i id="managerIcon">▱</i><div><small id="managerType">FILE</small><b id="managerName">Project Notes</b><em id="managerPath">C:\Users\You\Documents\notes.txt</em></div></div><div class="manage-actions"><button>＋ 追加</button><button>↑↓ 並べ替え</button><button>削除</button></div><p>ファイル、フォルダ、インストール済みアプリをワークスペースに登録。リングを回して選び、すぐに開けます。</p><div class="demo-search">Search or enter a command… <span>⌕</span></div></aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="statement-section"><p class="eyebrow">LESS SETUP. MORE FLOW.</p><h2>準備を減らす。<br><span>集中を増やす。</span></h2><p>仕事を始めるたびに、同じアプリを開き、同じ資料を探す。<br>Orbitは、その小さな摩擦を毎日から取り除きます。</p><div class="action-counter"><span>7 actions</span><i></i><b>1 click</b></div></section>
+    <section class="features-section" id="features">
+      <div class="feature-intro"><p class="eyebrow">EVERYTHING IN ITS ORBIT</p><h2>散らばった仕事を、<br>ひとつの軌道へ。</h2></div>
+      <div class="feature-grid">
+        <article class="feature-card feature-large"><div class="feature-copy"><span>01</span><h3>必要なものを、<br>まとめて起動。</h3><p>アプリ、ファイル、フォルダ、URLを自由に組み合わせ。Launchを押せば、すべてが順番に立ち上がります。</p></div><div class="stack-visual" aria-hidden="true"><div class="stack-card s1"><i class="app-icon browser">◉</i><span>Project board</span><b>Ready</b></div><div class="stack-card s2"><i class="app-icon figma">F</i><span>Design file</span><b>Ready</b></div><div class="stack-card s3"><i class="app-icon folder">▰</i><span>Assets folder</span><b>Ready</b></div></div></article>
+        <article class="feature-card"><div class="feature-copy"><span>02</span><h3>仕事ごとに、<br>ワークスペースを。</h3><p>案件、会議、集中時間。目的に合わせて環境を保存し、迷わず切り替え。</p></div><div class="mini-orbits" aria-hidden="true"><i></i><i></i><i></i><b>O</b></div></article>
+        <article class="feature-card light-card"><div class="feature-copy"><span>03</span><h3>あなたのデータは、<br>あなたの手元に。</h3><p>ワークスペース情報は端末内に保存。仕事の中身をクラウドへ送ることはありません。</p></div><div class="privacy-pill"><i>✓</i><span><b>Stored locally</b><small>Your data stays on this device</small></span></div></article>
+      </div>
+    </section>
+    <section class="flow-section"><div class="flow-sticky"><p class="eyebrow">FROM ZERO TO FLOW</p><h2>開く。ではなく、<br><span>始める。</span></h2><p>Orbitはランチャーを意識させません。<br>選んで、押す。それだけで仕事に入れます。</p></div><ol class="flow-steps"><li><span>01</span><div><b>Organize</b><h3>仕事をまとめる</h3><p>必要なアプリや資料を、ドラッグ＆ドロップで追加。</p></div></li><li><span>02</span><div><b>Launch</b><h3>ワンクリックで起動</h3><p>保存した環境が、いつでも同じ状態で立ち上がる。</p></div></li><li><span>03</span><div><b>Focus</b><h3>すぐに集中する</h3><p>探す時間をなくして、本当にやるべき仕事へ。</p></div></li></ol></section>
+    <section class="pricing-section" id="pricing">
+      <div class="price-glow"></div><div class="pricing-heading"><p class="eyebrow">ONE PRICE. THE WHOLE PRODUCT.</p><h2>小さな月額を、<br>増やさない。</h2><p>Orbitは買い切り。機能制限も、追加プランもありません。</p></div>
+      <div class="price-card"><div class="price-top"><span>ORBIT WORKSPACELAUNCHER</span><span>FOR WINDOWS 10 & 11</span></div><div class="price-main"><div><small>ONE-TIME PURCHASE</small><p><sup>¥</sup>800<span> 税込</span></p><em>買い切り · 2台まで</em></div><ul><li>無制限のワークスペース</li><li>すべての起動機能</li></ul></div><a class="buy-button" href="https://apps.microsoft.com/detail/9PPDQFF0HBS7" target="_blank" rel="noopener noreferrer">Microsoft Storeで購入する <span>→</span></a><p class="price-note">Microsoft Storeの製品ページが開きます。</p></div>
+      <div class="no-free"><span class="no-free-mark"></span><div><h3>無料版は、つくりませんでした。</h3><p>機能を削った体験ではなく、完成したOrbitをすべてのユーザーへ届けたいから。購入前の不安は、インストール不要のブラウザデモで解消できます。</p><a href="#demo">デモをもう一度試す →</a></div></div>
+    </section>
+    <section class="faq-section" id="faq"><div><p class="eyebrow">QUESTIONS, ANSWERED.</p><h2>よくある質問。</h2></div><div class="faq-list">
+      <details><summary>無料版や無料トライアルはありますか？ <span>＋</span></summary><p>ありません。代わりに、製品の中心的な操作をサイト内のインタラクティブデモでお試しいただけます。登録やインストールは不要です。</p></details>
+      <details><summary>ブラウザデモと製品版の違いは？ <span>＋</span></summary><p>デモは操作感を再現したシミュレーションです。製品版では、ご自身の端末にある項目を登録して実際に起動できます。</p></details>
+      <details><summary>対応しているOSは？ <span>＋</span></summary><p>Windows 10およびWindows 11に対応しています。</p></details>
+      <details><summary>サブスクリプションですか？ <span>＋</span></summary><p>いいえ。Orbitは800円の買い切りです。月額料金はありません。</p></details>
+    </div></section>
+    <section class="final-cta"><div class="final-orbit" aria-hidden="true"><i></i></div><p class="eyebrow">READY WHEN YOU ARE.</p><h2>次の仕事は、<br>もっと速く始まる。</h2><div><a class="button button-primary" href="https://apps.microsoft.com/detail/9PPDQFF0HBS7" target="_blank" rel="noopener noreferrer">Microsoft Storeで購入 →</a><a class="button button-ghost" href="#demo">デモを試す</a></div></section>
+  </main>
+  <footer><a class="brand" href="#top"><span class="brand-mark"><i></i></span><span>Orbit</span></a><p>WorkspaceLauncher for focused work.</p><div><a href="#features">機能</a><a href="#demo">デモ</a><a href="#pricing">価格</a><a href="#faq">FAQ</a></div><small>© 2026 Orbit. All rights reserved.</small></footer>
+</body>
+</html>
